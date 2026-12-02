@@ -1,0 +1,5 @@
+{
+  "name": "Cronômetro e Temporizador",
+  "description": "Cronômetro com registro de voltas e temporizador regressivo com presets, atalhos de teclado, sons sintetizados e tema claro/escuro.",
+  "requestFramePermissions": []
+}
